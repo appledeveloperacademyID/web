@@ -4,6 +4,10 @@
 	--font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
+html {
+	scroll-behavior: smooth;
+}
+
 @keyframes blob-drift-bottom-left {
 	0%,
 	100% {
