@@ -8,7 +8,7 @@ const navLinks = [
 
 export default function Navbar() {
   return (
-    <header className="sticky top-0 z-20 w-full border-b border-white/5 bg-black/20 px-6 py-5 backdrop-blur-md md:px-10">
+    <header className="fixed top-0 z-20 w-full bg-linear-to-t to-black/20 px-6 py-5 backdrop-blur-md md:px-10">
       <nav className="mx-auto flex max-w-6xl items-center justify-between gap-4">
         <a href="/" className="flex shrink-0 items-baseline gap-0.5 text-white">
           <span className="text-xl font-bold tracking-tight md:text-2xl">ADA</span>
